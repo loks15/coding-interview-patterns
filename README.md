@@ -169,3 +169,4 @@ Each template runs on its own: `node sliding-window.js` or `python3 sliding_wind
 
 The text and diagrams are licensed under [CC BY 4.0](LICENSE): share and adapt them freely, with a credit and a link to [readmedaily.com](https://readmedaily.com). The code is under the [MIT licence](LICENSE-CODE).
 # coding-interview-patterns
+# coding-interview-patterns
