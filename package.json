@@ -1,0 +1,16 @@
+{
+  "name": "coding-interview-patterns",
+  "private": true,
+  "description": "Visual guide to coding interview patterns, with diagrams, JavaScript and Python templates and practice problems",
+  "homepage": "https://readmedaily.com/patterns/",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview-image": "node scripts/render-preview.mjs"
+  }
+}

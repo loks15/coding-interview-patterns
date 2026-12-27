@@ -1,0 +1,229 @@
+{
+  "site": "https://readmedaily.com",
+  "groups": [
+    {
+      "id": "arrays-and-strings",
+      "title": "Arrays and strings",
+      "summary": "Techniques for getting through a list or a piece of text in a single pass.",
+      "patterns": [
+        {
+          "slug": "hashing",
+          "title": "Hashing",
+          "signal": "Seen it before? Counts, pairs, duplicates, groups",
+          "time": "O(n)",
+          "space": "O(n)",
+          "needs": "Nothing",
+          "problems": [
+            { "slug": "two-sum", "title": "Two Sum", "difficulty": "easy" },
+            { "slug": "contains-duplicate", "title": "Contains Duplicate", "difficulty": "easy" },
+            { "slug": "group-anagrams", "title": "Group Anagrams", "difficulty": "medium" },
+            { "slug": "first-missing-positive", "title": "First Missing Positive", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "two-pointers",
+          "title": "Two pointers",
+          "signal": "The input is sorted and you need a pair or a triple",
+          "time": "O(n)",
+          "space": "O(1)",
+          "needs": "Sorted input, or a string read from both ends",
+          "problems": [
+            { "slug": "valid-palindrome", "title": "Valid Palindrome", "difficulty": "easy" },
+            { "slug": "two-sum-sorted-array", "title": "Two Sum on a Sorted Array", "difficulty": "medium" },
+            { "slug": "three-sum", "title": "3Sum", "difficulty": "medium" },
+            { "slug": "container-with-most-water", "title": "Container With Most Water", "difficulty": "medium" },
+            { "slug": "trapping-rain-water", "title": "Trapping Rain Water", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "sliding-window",
+          "title": "Sliding window",
+          "signal": "Longest or shortest stretch, substring or subarray",
+          "time": "O(n)",
+          "space": "O(1) to O(k)",
+          "needs": "A contiguous stretch",
+          "problems": [
+            { "slug": "maximum-sum-subarray-of-size-k", "title": "Maximum Sum Subarray of Size K", "difficulty": "easy" },
+            { "slug": "longest-substring-without-repeating-characters", "title": "Longest Substring Without Repeating Characters", "difficulty": "medium" },
+            { "slug": "minimum-size-subarray-sum", "title": "Minimum Size Subarray Sum", "difficulty": "medium" },
+            { "slug": "minimum-window-substring", "title": "Minimum Window Substring", "difficulty": "hard" },
+            { "slug": "sliding-window-maximum", "title": "Sliding Window Maximum", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "prefix-sums",
+          "title": "Prefix sums",
+          "signal": "Many range sums, or subarrays that add up to k",
+          "time": "O(n) build, O(1) per query",
+          "space": "O(n)",
+          "needs": "Range totals",
+          "problems": [
+            { "slug": "find-pivot-index", "title": "Find Pivot Index", "difficulty": "easy" },
+            { "slug": "subarray-sum-equals-k", "title": "Subarray Sum Equals K", "difficulty": "medium" },
+            { "slug": "shortest-subarray-with-sum-at-least-k", "title": "Shortest Subarray with Sum at Least K", "difficulty": "hard" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "searching",
+      "title": "Searching",
+      "summary": "Finding a value or a boundary in sorted data without looking at every item.",
+      "patterns": [
+        {
+          "slug": "binary-search",
+          "title": "Binary search",
+          "signal": "The input is sorted and you need one value",
+          "time": "O(log n)",
+          "space": "O(1)",
+          "needs": "Sorted input",
+          "problems": [
+            { "slug": "binary-search", "title": "Binary Search", "difficulty": "easy" },
+            { "slug": "search-insert-position", "title": "Search Insert Position", "difficulty": "easy" },
+            { "slug": "search-in-rotated-sorted-array", "title": "Search in Rotated Sorted Array", "difficulty": "medium" },
+            { "slug": "median-of-two-sorted-arrays", "title": "Median of Two Sorted Arrays", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "binary-search-on-answer",
+          "title": "Binary search on the answer",
+          "signal": "Smallest speed, size or capacity that still works",
+          "time": "O(log range × check)",
+          "space": "O(1)",
+          "needs": "A yes/no check that flips once",
+          "problems": [
+            { "slug": "arranging-coins", "title": "Arranging Coins", "difficulty": "easy" },
+            { "slug": "koko-eating-bananas", "title": "Koko Eating Bananas", "difficulty": "medium" },
+            { "slug": "split-array-largest-sum", "title": "Split Array Largest Sum", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "peak-finding",
+          "title": "Peak finding",
+          "signal": "Values rise and then fall, or any local maximum",
+          "time": "O(log n)",
+          "space": "O(1)",
+          "needs": "Neighbours that differ",
+          "problems": [
+            { "slug": "peak-index-in-a-mountain-array", "title": "Peak Index in a Mountain Array", "difficulty": "easy" },
+            { "slug": "find-peak-element", "title": "Find Peak Element", "difficulty": "medium" },
+            { "slug": "find-in-mountain-array", "title": "Find in Mountain Array", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "matrix-search",
+          "title": "Matrix search",
+          "signal": "A grid whose rows and columns are sorted",
+          "time": "O(rows + columns)",
+          "space": "O(1)",
+          "needs": "Sorted rows and columns",
+          "problems": [
+            { "slug": "count-negatives-in-a-sorted-matrix", "title": "Count Negative Numbers in a Sorted Matrix", "difficulty": "easy" },
+            { "slug": "search-a-2d-matrix-ii", "title": "Search a 2D Matrix II", "difficulty": "medium" },
+            { "slug": "kth-smallest-in-a-sorted-matrix", "title": "Kth Smallest Element in a Sorted Matrix", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "rotated-array-search",
+          "title": "Rotated sorted arrays",
+          "signal": "A sorted array that has been rotated",
+          "time": "O(log n)",
+          "space": "O(1)",
+          "needs": "A sorted array rotated once",
+          "problems": [
+            { "slug": "check-if-array-is-sorted-and-rotated", "title": "Check if Array Is Sorted and Rotated", "difficulty": "easy" },
+            { "slug": "find-minimum-in-rotated-sorted-array", "title": "Find Minimum in Rotated Sorted Array", "difficulty": "medium" },
+            { "slug": "find-minimum-in-rotated-sorted-array-ii", "title": "Find Minimum in Rotated Sorted Array II", "difficulty": "hard" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stacks-and-linked-lists",
+      "title": "Stacks and linked lists",
+      "summary": "Problems where the order things arrive in, or the links between them, do the work.",
+      "patterns": [
+        {
+          "slug": "stack",
+          "title": "Monotonic stack",
+          "signal": "Next greater item, matching brackets, undo",
+          "time": "O(n)",
+          "space": "O(n)",
+          "needs": "\"Next greater\" or \"most recent first\"",
+          "problems": [
+            { "slug": "valid-parentheses", "title": "Valid Parentheses", "difficulty": "easy" },
+            { "slug": "daily-temperatures", "title": "Daily Temperatures", "difficulty": "medium" },
+            { "slug": "largest-rectangle-in-histogram", "title": "Largest Rectangle in Histogram", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "linked-list-pointers",
+          "title": "Fast and slow pointers",
+          "signal": "Linked list: cycles, middle, reversing in place",
+          "time": "O(n)",
+          "space": "O(1)",
+          "needs": "A linked list",
+          "problems": [
+            { "slug": "reverse-linked-list", "title": "Reverse Linked List", "difficulty": "easy" },
+            { "slug": "linked-list-cycle-ii", "title": "Linked List Cycle II", "difficulty": "medium" },
+            { "slug": "reverse-nodes-in-k-group", "title": "Reverse Nodes in k-Group", "difficulty": "hard" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "title": "Trees",
+      "summary": "Binary trees and binary search trees: solving each subtree with recursion, or sweeping the tree level by level.",
+      "patterns": [
+        {
+          "slug": "tree-dfs",
+          "title": "Tree DFS",
+          "signal": "Binary tree: depths, paths, checking every subtree",
+          "time": "O(n)",
+          "space": "O(height)",
+          "needs": "A tree",
+          "problems": [
+            { "slug": "maximum-depth-of-binary-tree", "title": "Maximum Depth of Binary Tree", "difficulty": "easy" },
+            { "slug": "validate-binary-search-tree", "title": "Validate Binary Search Tree", "difficulty": "medium" },
+            { "slug": "binary-tree-maximum-path-sum", "title": "Binary Tree Maximum Path Sum", "difficulty": "hard" }
+          ]
+        },
+        {
+          "slug": "tree-bfs",
+          "title": "Tree BFS",
+          "signal": "Binary tree: level by level, nearest leaf",
+          "time": "O(n)",
+          "space": "O(width)",
+          "needs": "A tree",
+          "problems": [
+            { "slug": "minimum-depth-of-binary-tree", "title": "Minimum Depth of Binary Tree", "difficulty": "easy" },
+            { "slug": "binary-tree-level-order-traversal", "title": "Binary Tree Level Order Traversal", "difficulty": "medium" },
+            { "slug": "serialize-and-deserialize-binary-tree", "title": "Serialize and Deserialize Binary Tree", "difficulty": "hard" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graphs-and-grids",
+      "title": "Graphs and grids",
+      "summary": "Exploring things that are connected, such as cells in a grid or words one letter apart, one neighbour at a time.",
+      "patterns": [
+        {
+          "slug": "bfs-and-dfs",
+          "title": "BFS and DFS",
+          "signal": "Grid or graph: shortest route, regions, spreading",
+          "time": "O(V + E)",
+          "space": "O(V)",
+          "needs": "A grid or graph",
+          "problems": [
+            { "slug": "flood-fill", "title": "Flood Fill", "difficulty": "easy" },
+            { "slug": "number-of-islands", "title": "Number of Islands", "difficulty": "medium" },
+            { "slug": "rotting-oranges", "title": "Rotting Oranges", "difficulty": "medium" },
+            { "slug": "word-ladder", "title": "Word Ladder", "difficulty": "hard" }
+          ]
+        }
+      ]
+    }
+  ]
+}
